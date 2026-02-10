@@ -1,6 +1,6 @@
 ## Hi 🌷! My name is Gaia 
 
-I’m a MSc Econometrics graduate from the University of Amsterdam with a strong interest in data analytics and data science, particularly applied, data-driven problem solving.
+I’m an MSc Econometrics graduate from the University of Amsterdam, interested in building a career in data analytics or data science.
 
 ## 📫 Contacts 
 - [Linkedin](https://www.linkedin.com/in/gaiaabbate)
